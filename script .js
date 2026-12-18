@@ -1,5 +1,4 @@
-/* ==========================================================
-       script.js — Digital Marketing Training Centre
+    script.js — Digital Marketing Training Centre
        1. Mobile menu            4. FAQ accordion
        2. Header & scroll spy    5. Animated counters
        3. Course filter          6. Enquiry form
